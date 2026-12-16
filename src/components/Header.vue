@@ -8,7 +8,7 @@
         <p class="logo">LABB 3</p>
 
         <nav class="main-menu">
-            <RouterLink to="/" class="current-page menu-item">Startsida</RouterLink>
+            <RouterLink to="/" class="menu-item">Startsida</RouterLink>
             <RouterLink to="/games" class="menu-item">Spelbibliotek</RouterLink>
             <RouterLink to="/info" class="menu-item">Info</RouterLink>
         </nav>
@@ -56,9 +56,6 @@
         color: palevioletred;
     }
 
-    .current-page {
-        text-decoration: underline;
-    }
 
     @media (min-width:1024px) {
 

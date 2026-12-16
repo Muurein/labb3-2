@@ -1,6 +1,6 @@
 import type { GameItem } from "@/components/games/GameItem.vue";
 
-const url = "http://localhost:3000/games/"
+const url = "http://localhost:3000/games"
 
 //hämta spel
 export const getItems = async (): Promise<GameItem[]> => {
@@ -17,7 +17,7 @@ export const getItems = async (): Promise<GameItem[]> => {
 }
 
 //skapa spel
-export const createGame = async (game: Omit<GameItem, "id">): Promise<GameItem> => {
+export const createItem = async (game: Omit<GameItem, "id">): Promise<GameItem> => {
     const response = await fetch(url, {
         method: "POST",
         headers: {
@@ -35,7 +35,7 @@ export const createGame = async (game: Omit<GameItem, "id">): Promise<GameItem> 
 
 
 //ta bort spel
-export const deleteGame = async (id: number): Promise<void> => {
+export const deleteItem = async (id: number): Promise<void> => {
     const response = await fetch(`${url}/${id}`, { method: "DELETE"});
 
     if(!response.ok) {
