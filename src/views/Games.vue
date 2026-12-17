@@ -63,8 +63,38 @@
 </template>
 
 <style scoped>
-    h1 {
-        color: blue;
+    main {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin-top: 2em;
+        margin-right: auto;
+        margin-left: auto;
+        width: 70%;
+    }
+
+    main h1 {
+        margin-bottom: 0.8em;
+        text-align: center;
+        letter-spacing: 1px;
+    }
+
+    main h2 {
+        margin-top: 2.5em;
+    }
+
+    main p {
+        margin-top: 1em;
+    }
+
+    
+
+    @media (min-width:1024px) {
+
+        main {
+            margin-top: 3em;;
+            width: 40%;
+        }
     }
 </style>
 
