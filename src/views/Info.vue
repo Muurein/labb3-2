@@ -25,6 +25,12 @@
             I mångt och mycket ogillar jag att allt (TypeScript, CSS och HTML) är i samma fil. Det är lättare att dela upp dem i egna filer. Dock ser jag absolut fördelarna med att 
             ha allt på samma ställe, speciellt om man jobbar med små projekt så jag kan ändå se mig själv jobba mer med Vue om jag gör just små projekt. 
         </p>
+
+        <h2>Installation</h2>
+        <p>
+            Jag installerade Vue genom att följa guiden i den officiella dokumentationen där jag följde deras uppsättning via NPM, men jag valde att installera med TypeScript. Därefter 
+            valde jag att använda Composition API.
+        </p>
     </main>
 </template>
 
@@ -45,6 +51,10 @@
         letter-spacing: 1px;
     }
 
+    main h2 {
+        margin-top: 2.5em;
+    }
+    
     main p {
         margin-top: 1em;
     }
